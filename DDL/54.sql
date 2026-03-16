@@ -1,0 +1,7 @@
+CREATE TABLE OrgChartAdj
+(
+  emp VARCHAR(16) PRIMARY KEY,
+  boss VARCHAR(16),
+  role VARCHAR(16) NOT NULL,
+    CONSTRAINT fk_OrgChartAdj FOREIGN KEY (boss) REFERENCES OrgChartAdj(emp)
+)

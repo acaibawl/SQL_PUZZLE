@@ -1,0 +1,20 @@
+WITH C_BASE AS (
+  SELECT *
+    FROM `Class_C`
+  EXCEPT
+  SELECT *
+    FROM `Class_D`
+),
+D_BASE AS (
+  SELECT *
+    FROM `Class_D`
+  EXCEPT
+  SELECT *
+    FROM `Class_C`
+)
+SELECT *
+  FROM C_BASE
+UNION
+SELECT *
+  FROM D_BASE
+ORDER BY id;

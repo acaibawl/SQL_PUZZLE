@@ -1,0 +1,5 @@
+CREATE TABLE Graduates
+(
+  name VARCHAR(16) NOT NULL PRIMARY KEY,
+  income INTEGER NOT NULL
+)

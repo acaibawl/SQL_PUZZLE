@@ -1,0 +1,22 @@
+version: '3.8'
+
+services:
+  db:
+    image: mysql:8
+    restart: unless-stopped
+    environment:
+      MYSQL_ROOT_PASSWORD: rootpassword   # 必要に応じて変更
+      MYSQL_DATABASE: mydb                # 起動時に作成するデータベース（任意）
+      MYSQL_USER: docker                    # 任意のユーザー
+      MYSQL_PASSWORD: password        # 任意のユーザーパスワード
+    ports:
+      - "3306:3306"
+    volumes:
+      - ./data:/var/lib/mysql
+      - ./mysql_init:/docker-entrypoint-initdb.d  # 初期化SQLやスクリプトを置く（任意）
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "localhost"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    command: --mysql-native-password=ON

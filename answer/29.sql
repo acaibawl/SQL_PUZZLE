@@ -1,0 +1,3 @@
+SELECT * FROM `tbl_A`
+INTERSECT
+SELECT * FROM `tbl_B`

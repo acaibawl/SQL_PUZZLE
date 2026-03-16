@@ -1,0 +1,3 @@
+SELECT * FROM `tbl_A`
+UNION
+SELECT * FROM `tbl_B`

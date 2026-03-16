@@ -1,0 +1,6 @@
+SELECT *
+  FROM `Class_C`
+UNION
+SELECT *
+  FROM `Class_D`
+ORDER BY id;

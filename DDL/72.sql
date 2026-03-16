@@ -1,0 +1,7 @@
+CREATE TABLE ArrayTblRow
+(
+  col_id INTEGER NOT NULL,
+  seq INTEGER NOT NULL,
+  val INTEGER NOT NULL,
+    CONSTRAINT PK_ArrayTblRow PRIMARY KEY (col_id, seq)
+);

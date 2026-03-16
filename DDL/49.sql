@@ -1,0 +1,5 @@
+CREATE TABLE Weights
+(
+  student_id CHAR(4) NOT NULL PRIMARY KEY,
+  weight INTEGER NOT NULL
+)

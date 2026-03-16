@@ -1,0 +1,2 @@
+CREATE TABLE Alphabet
+  (letter CHAR(1) PRIMARY KEY);

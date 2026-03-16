@@ -1,0 +1,5 @@
+CREATE TABLE Heights
+(
+ name VARCHAR(32) PRIMARY KEY,
+  height INTEGER NOT NULL
+)

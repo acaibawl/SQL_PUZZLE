@@ -1,0 +1,5 @@
+CREATE TABLE PopTbl
+(
+  pref_name VARCHAR(32) PRIMARY KEY,
+  population INTEGER NOT NULL
+)

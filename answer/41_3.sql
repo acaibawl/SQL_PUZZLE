@@ -1,0 +1,6 @@
+SELECT num
+  FROM `Numbers`
+ WHERE num BETWEEN 1 AND (SELECT MAX(num) FROM `Gaps`)
+EXCEPT
+SELECT num
+  FROM `Gaps`
